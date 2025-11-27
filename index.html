@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G T INVESTITOR DOO</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: #ffffff;
+            color: #1a1a1a;
+        }
+
+        h1, h2, h3 {
+            font-weight: 700;
+        }
+
+        /* ──────────────────────────────
+           AVANT-GARDE NAVIGATION
+        ───────────────────────────────*/
+
+        nav {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 5%;
+            background: #000;
+            color: #fff;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+            flex-wrap: wrap;
+            border-bottom: 2px solid #ffffff30;
+        }
+
+        nav div:first-child {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: -1px;
+            max-width: 35%;
+        }
+
+        nav div:last-child {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            max-width: 65%;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 18px;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 13.5px;
+            letter-spacing: 0.5px;
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            height: 2px;
+            width: 0%;
+            background: #fff;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        @media (max-width: 900px) {
+            nav {
+                padding: 12px;
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav div:first-child {
+                max-width: 100%;
+                margin-bottom: 8px;
+                text-align: center;
+            }
+
+            nav div:last-child {
+                justify-content: center;
+                max-width: 100%;
+            }
+
+            nav a {
+                margin: 6px 10px;
+            }
+        }
+
+        /* ──────────────────────────────
+           GENERAL SECTIONS
+        ───────────────────────────────*/
+
+        section {
+            padding: 80px 8% 60px;
+        }
+
+        /* Reduced hero */
+        .hero {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #f2f2f2;
+            padding-top: 120px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: #000;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 20px;
+            border: 2px solid #000;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: none;
+            color: #000;
+        }
+
+        .services, .advantages, .process {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .icon-right {
+            float: right;
+            font-size: 70px;
+            opacity: 0.25;
+        }
+
+        /* Contacts (reduced size) */
+        .contacts-block {
+            min-height: 60vh;
+            background: #000;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-form {
+            margin-top: 25px;
+            max-width: 350px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 11px;
+            margin-bottom: 10px;
+            border: none;
+        }
+
+        footer {
+            background: #111;
+            color: #fff;
+            padding: 25px 10%;
+            text-align: center;
+        }
+
+        @media (max-width: 900px) {
+            .services, .advantages, .process {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div><strong>G T INVESTITOR DOO</strong></div>
+
+    <div>
+        <a href="#hero">Početna</a>
+        <a href="#about">O nama</a>
+        <a href="#services">Usluge</a>
+        <a href="#advantages">Prednosti</a>
+        <a href="#process">Proces</a>
+        <a href="#contacts">Kontakt</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+    <h1>G T INVESTITOR DOO</h1>
+    <h3>
+        Vaš strateški partner u upravljanju poslovnim procesima, finansijama i razvoju projekata.
+        Kreiramo efikasna i održiva rešenja koja podržavaju rast i unapređenje poslovanja.
+    </h3>
+    <a href="#contacts" class="btn">Kontakt</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>Ko Smo Mi – Vizija Iza Poslovnih Rešenja</h2>
+    <p>
+        G T INVESTITOR DOO je konsultantska kompanija koja spaja stručno finansijsko znanje i savremene metode upravljanja projektima.
+        Naš pristup se zasniva na dubinskoj analizi potreba klijenata i razvoju prilagođenih strategija koje donose merljive rezultate.
+        Pomažemo kompanijama da optimizuju procese i ojačaju kontrolu nad investicijama.
+        Sa timom iskusnih stručnjaka, pružamo podršku kroz sve faze poslovanja.
+    </p>
+    <div class="icon-right">👥</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Šta Radimo – Naše Ključne Usluge</h2>
+
+    <div class="services">
+        <div>
+            <h3>Upravljanje Biznisom i Administracijom</h3>
+            <p>
+                Pružamo podršku u organizaciji poslovnih procesa i administrativnog upravljanja.
+                Optimizujemo radne tokove i uvodimo efikasne sisteme kontrole.
+            </p>
+        </div>
+
+        <div>
+            <h3>Upravljanje Projektima</h3>
+            <p>
+                Vodimo projekte od planiranja do realizacije, koristeći savremene metodologije.
+                Obezbeđujemo transparentnost i predvidljivost procesa.
+            </p>
+        </div>
+
+        <div>
+            <h3>Biznis Konsalting i Finansijski Saveti</h3>
+            <p>
+                Pomažemo kompanijama da donose informisane odluke i razvijaju održive strategije rasta.
+                Pripremamo analize, procene rizika i finansijske planove.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section id="advantages">
+    <h2>Zašto Izabrati Nas</h2>
+
+    <div class="advantages">
+        <div>
+            <h3>Individualni Pristup</h3>
+            <p>Svaki klijent dobija rešenje kreirano prema njegovim ciljevima i kapacitetima.</p>
+        </div>
+
+        <div>
+            <h3>Transparentnost i Kontrola</h3>
+            <p>Nudimo potpunu vidljivost procesa, jasnu dokumentaciju i praćenje rezultata.</p>
+        </div>
+
+        <div>
+            <h3>Iskustvo i Stručnost</h3>
+            <p>Dugogodišnje znanje u biznisu, finansijama i projektima garantuje profesionalnu podršku.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+    <h2>Kako Radimo – Naš Proces</h2>
+
+    <div class="process">
+        <div>
+            <h3>1. Analiza i Planiranje</h3>
+            <p>Detaljno sagledavamo potrebe klijenta i kreiramo strategiju.</p>
+        </div>
+
+        <div>
+            <h3>2. Implementacija Rešenja</h3>
+            <p>Sprovodimo optimizacije i koordiniramo sve ključne aktivnosti.</p>
+        </div>
+
+        <div>
+            <h3>3. Praćenje i Unapređenje</h3>
+            <p>Kontinuirano pratimo rezultate i unapređujemo procese.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="contacts-block" id="contacts">
+    <h2>Stupite u Kontakt sa Nama</h2>
+    <p>
+        Za sve upite i saradnju, slobodno nam pišite putem e-pošte.
+        Otvoreni smo za projekte svih razmera i spremni da podržimo razvoj vašeg poslovanja.
+    </p>
+
+    <h3>Email: <a href="mailto:office@gtinvestitor.biz" style="color:#fff;">office@gtinvestitor.biz</a></h3>
+    <h3>Adresa: Dr Milutina Ivkovica 2A, Beograd 11000, PAK 116455</h3>
+
+    <div class="contact-form">
+        <input type="text" placeholder="Ime">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Poruka" rows="3"></textarea>
+        <a class="btn">Pošalji</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 G T INVESTITOR DOO – Sva prava zadržana.  
+    <br>Dr Milutina Ivkovica 2A, Beograd 11000
+</footer>
+
+</body>
+</html>
